@@ -1,6 +1,6 @@
 以下は全てEFIシステムパーティション(ESP)ないしはISO9660ファイルシステム上に存在する。
 
-- walbrix  (squashfs)
+- walbrix  ([squashfs](https://ja.wikipedia.org/wiki/SquashFS)イメージファイル)
     - [background.png](https://github.com/wbrxcorp/walbrix/blob/master/files/walbrix/background.png) (ブートメニューの背景画像)
     - [grub.cfg](https://github.com/wbrxcorp/walbrix/blob/master/files/walbrix/grub.cfg)  (ブートメニューのメイン定義ファイル)
     - grubvars.cfg (WALBRIX_VERSION,WALBRIX_BUILD_IDなど、このイメージに関する各種メタデータ)
