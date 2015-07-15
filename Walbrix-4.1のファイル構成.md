@@ -22,7 +22,7 @@
     - boot.img (CDのみ。BIOSでCDブートするのに必要な El Toritoイメージ。grub2-mkimageで生成)
     - [efiboot.img](https://wiki.freebsd.org/UEFI#CD.2FDVD_Boot_under_UEFI) (CDのみ。UEFIでCDブートするのに必要なFATのイメージファイル)
     - grub/
-        - grub.cfg (CDブートの場合を除き、squashfsの中の grub.cfg又はinstall.cfgにまるごと制御を移すだけのスタブ)
+        - grub.cfg ([CDブートの場合](https://github.com/wbrxcorp/walbrix/blob/master/files/iso9660/grub.cfg)を除き、squashfsの中の grub.cfg又はinstall.cfgにまるごと制御を移すだけのスタブ)
         - walbrix.cfg (Xenや Linuxの起動パラメータに影響を与える各種変数。インストール時に生成）
         - fonts/unicode.pf2 (メニュー表示に使用されるフォント)
 - EFI/
