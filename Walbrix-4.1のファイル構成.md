@@ -9,7 +9,7 @@
         - boot/
             - kernel
             - initramfs (cpio.xz)
-                - init (Walbrixに特化されたinitスクリプト)
+                - [init](https://github.com/wbrxcorp/walbrix/blob/master/files/walbrix/init) (Walbrixに特化されたinitスクリプト)
                 - init.gentoo (オリジナルのinitスクリプト) 
             - memtest86plus/memtest (i686のみ。[memtest86+](http://www.memtest.org/))
         - bin/ dev/ etc/ home/ lib32/ lib64/ mnt/ proc/ root/ run/ sbin/ sys/ tmp/ usr/ var/
