@@ -1,5 +1,5 @@
 - walbrix  (squashfs)
-    - background.png (ブートメニューの背景画像)
+    - [background.png](https://github.com/wbrxcorp/walbrix/blob/master/files/walbrix/background.png) (ブートメニューの背景画像)
     - grub.cfg  (ブートメニューのメイン定義ファイル)
     - grubvars.cfg (WALBRIX_VERSION,WALBRIX_BUILD_IDなど、このイメージに関する各種メタデータ)
     - install.cfg (インストーラのためのブートメニュー定義ファイル)
