@@ -9,7 +9,7 @@
             - initramfs (cpio.xz)
                 - init (Walbrixに特化されたinitスクリプト)
                 - init.gentoo (オリジナルのinitスクリプト) 
-            - memtest86plus/memtest (i686のみ。memtest86+)
+            - memtest86plus/memtest (i686のみ。[memtest86+](http://www.memtest.org/))
     - wbui/ (ブートスプラッシュとUIのためのオーバーレイ)
         - etc/splash/wb （スプラッシュ画面のリソース）
         - usr/sbin/wb
