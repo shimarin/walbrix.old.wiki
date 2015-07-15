@@ -26,7 +26,7 @@
     - Boot/
         - bootx64.efi (EFI版 grub。grub2-mkimageで生成)
     - Walbrix/
-        - xen.efi (EFI版Xen本体。UEFI専用機ではBIOS用のXenを起動できないためこちらを使用)
+        - [xen.efi](http://wiki.xenproject.org/wiki/Xen_EFI) (EFI版Xen本体。UEFI専用機ではBIOS用のXenを起動できないためこちらを使用)
         - xen.cfg (EFI版Xenの起動設定ファイル。grubから値を引き回せないためこちらにはこちらで必要な設定を書いておく必要がある)
         - kernel (squashfs内の /x86_64/boot/kernelと同一。UEFI版Xenを起動する際にはgrubの機能を使えず、squashfs内のファイルを読めないため同じものをここに配置)
         - initramfs (同上)
