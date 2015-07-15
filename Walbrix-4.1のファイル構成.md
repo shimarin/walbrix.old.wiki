@@ -1,8 +1,8 @@
 - walbrix  (squashfs)
     - [background.png](https://github.com/wbrxcorp/walbrix/blob/master/files/walbrix/background.png) (ブートメニューの背景画像)
-    - grub.cfg  (ブートメニューのメイン定義ファイル)
+    - [grub.cfg](https://github.com/wbrxcorp/walbrix/blob/master/files/walbrix/grub.cfg)  (ブートメニューのメイン定義ファイル)
     - grubvars.cfg (WALBRIX_VERSION,WALBRIX_BUILD_IDなど、このイメージに関する各種メタデータ)
-    - install.cfg (インストーラのためのブートメニュー定義ファイル)
+    - [install.cfg](https://github.com/wbrxcorp/walbrix/blob/master/files/walbrix/install.cfg) (インストーラのためのブートメニュー定義ファイル)
     - x86_64|i686/ (各アーキテクチャのOSイメージ本体)
         - boot/
             - kernel
@@ -11,9 +11,9 @@
                 - init.gentoo (オリジナルのinitスクリプト) 
             - memtest86plus/memtest (i686のみ。[memtest86+](http://www.memtest.org/))
     - wbui/ (ブートスプラッシュとUIのためのオーバーレイ)
-        - etc/splash/wb （スプラッシュ画面のリソース）
-        - usr/sbin/wb
-        - usr/share/wbui/
+        - [etc/splash/wb](https://github.com/wbrxcorp/walbrix/tree/master/files/splash) （スプラッシュ画面のリソース）
+        - [usr/sbin/wb](https://github.com/wbrxcorp/walbrix/blob/master/files/walbrix/wb)
+        - [usr/share/wbui/](https://github.com/wbrxcorp/walbrix/tree/master/wbui/src)
     - locale/ (ロケールごとのオーバーレイ)
 - boot/
     - boot.img (CDのみ。BIOSでCDブートするのに必要な El Toritoイメージ)
