@@ -18,7 +18,7 @@
         - [usr/share/wbui/](https://github.com/wbrxcorp/walbrix/tree/master/wbui/src)
     - locale/ (ロケールごとのオーバーレイ)
 - boot/
-    - boot.img (CDのみ。BIOSでCDブートするのに必要な El Toritoイメージ)
+    - boot.img (CDのみ。BIOSでCDブートするのに必要な El Toritoイメージ。grub2-mkimageで生成)
     - [efiboot.img](https://wiki.freebsd.org/UEFI#CD.2FDVD_Boot_under_UEFI) (CDのみ。UEFIでCDブートするのに必要なFATのイメージファイル)
     - grub/
         - grub.cfg (squashfsの中の grub.cfg又はinstall.cfgにまるごと制御を移すだけのスタブ)
