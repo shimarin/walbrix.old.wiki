@@ -17,7 +17,7 @@
     - locale/ (ロケールごとのオーバーレイ)
 - boot/
     - boot.img (CDのみ。BIOSでCDブートするのに必要な El Toritoイメージ)
-    - efiboot.img (CDのみ。UEFIでCDブートするのに必要なFATのイメージファイル)
+    - [efiboot.img](https://wiki.freebsd.org/UEFI#CD.2FDVD_Boot_under_UEFI) (CDのみ。UEFIでCDブートするのに必要なFATのイメージファイル)
     - grub/
         - grub.cfg (squashfsの中の grub.cfg又はinstall.cfgにまるごと制御を移すだけのスタブ)
         - walbrix.cfg (Xenや Linuxの起動パラメータに影響を与える各種変数。インストール時に生成）
