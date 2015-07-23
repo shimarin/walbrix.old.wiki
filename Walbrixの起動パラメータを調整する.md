@@ -36,3 +36,7 @@ set WALBRIX_BOOT=UUID=XXXX-YYYY
 ```
 mount -o remount,ro /.overlay/boot
 ```
+
+### 注意事項
+
+/.overlay/boot/boot/grub/walbrix.cfg の内容は EFI版 Xenを起動するときには効きません。EFI版 Xenで起動する時の各種パラメータを調整したい場合は /.overlay/boot/EFI/Walbrix/xen.cfg を変更してください。
