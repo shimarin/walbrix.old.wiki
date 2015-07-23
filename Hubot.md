@@ -31,3 +31,7 @@ slackのチャンネルにhubotを引っ張りこみ、myhubot ping と話しか
 ### Slack側でhubot連携を有効にしてキーを生成する方法
 
 チャンネルの + Add a service integration をクリックして、たくさんある連携可能サービスの中から hubotを選択して有効にする。するとhubot用のキー(API Token)が発行される。
+
+### trello
+
+node-trello を npm install済みなので多分 Trello = require("node-trello") して使えるのではないかと（未テスト）
