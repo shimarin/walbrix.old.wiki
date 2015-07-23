@@ -8,8 +8,7 @@ mkdir myhubot
 cd myhubot
 ```
 
-yo hubot コマンドで hubotを生成
-Bot Adapter: の質問には slack と答える（他は適当で良い）
+yo hubot コマンドで hubotを生成、そのさい Bot Adapter: の質問には slack と答える（他は適当で良い）
 
 ```
 yo hubot
