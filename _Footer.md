@@ -1,1 +1,1 @@
-Copyright (c) 2010-2015 Walbrix Corporation
+Copyright (c) 2010-2015 [Walbrix Corporation](http://www.walbrix.com/jp/)
