@@ -1,3 +1,6 @@
+たった15分、専門知識不要で普通のパソコンを自分専用のサーバーに変身させるOS
+それが Walbrix (ワルブリックス)です。
+
 Webサイト: http://www.walbrix.net
 
 サポートフォーラム: http://forum.walbrix.net
