@@ -28,3 +28,6 @@ botを起動
 
 slackのチャンネルに引っ張りこみ、myhubot ping と話しかけると PONG と返答がかえる
 
+### Slack側でhubot連携を有効にしてキーを生成する方法
+
+チャンネルの + Add a service integration をクリックして、たくさんある連携可能サービスの中から hubotを選択して有効にする。するとhubot用のキー(API Token)が発行される。
