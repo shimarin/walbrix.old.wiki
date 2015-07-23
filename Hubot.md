@@ -26,7 +26,7 @@ botを起動
 ./bin/hubot --adapter slack
 ```
 
-slackのチャンネルに引っ張りこみ、myhubot ping と話しかけると PONG と返答がかえる
+slackのチャンネルにhubotを引っ張りこみ、myhubot ping と話しかけると PONG と返答がかえる
 
 ### Slack側でhubot連携を有効にしてキーを生成する方法
 
