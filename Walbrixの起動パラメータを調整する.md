@@ -7,7 +7,7 @@ Walbrixはユーザーがなるべく設定ファイルに触らなくても良�
 mount -o remount,rw /.overlay/boot
 ```
 
-walbrix.cfgは grub(ブートローダー)に読み込まれるので、grubの書式で書く必要があります。下記のように、一行にひとつの"set 変数名=値"が書かれます。
+walbrix.cfgは grub(ブートローダー)によって読み込まれるので、grubが理解できる書式で書く必要があります。下記のように、一行にひとつの"set 変数名=値"が書かれます。
 
 ```
 set WALBRIX_BOOT=UUID=XXXX-YYYY
