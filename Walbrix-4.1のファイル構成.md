@@ -3,7 +3,7 @@
 - walbrix  ([squashfs](https://ja.wikipedia.org/wiki/SquashFS)イメージファイル。xzはメモリを多く消費しそうなのでgz)
     - [background.png](https://github.com/wbrxcorp/walbrix/blob/master/files/walbrix/background.png) (ブートメニューの背景画像)
     - [grub.cfg](https://github.com/wbrxcorp/walbrix/blob/master/files/walbrix/grub.cfg)  (ブートメニューのメイン定義ファイル)
-    - grubvars.cfg (WALBRIX_VERSION,WALBRIX_BUILD_IDなど、このイメージに関する各種メタデータ)
+    - walbrix.cfg (WALBRIX_VERSION,WALBRIX_BUILD_IDなど、このイメージに関する各種メタデータ)
     - [install.cfg](https://github.com/wbrxcorp/walbrix/blob/master/files/walbrix/install.cfg) (インストーラのためのブートメニュー定義ファイル)
     - x86_64|i686/ (各アーキテクチャのOSイメージ本体)
         - boot/
