@@ -20,7 +20,7 @@ yo hubot
 export HUBOT_SLACK_TOKEN=xxxx-1234567890-yyyyyyyyyyyyyyyyyyyyyyyy
 ```
 
-botを起動
+botを起動 (停止は Ctrl+C)
 
 ```
 ./bin/hubot --adapter slack
