@@ -84,3 +84,17 @@ slackのチャンネルにhubotを引っ張りこみ、myhubot ping と話しか
 ### Slack側でhubot連携を有効にしてキーを生成する方法
 
 チャンネルの + Add a service integration をクリックして、たくさんある連携可能サービスの中から hubotを選択して有効にする。するとhubot用のキー(API Token)が発行される。
+
+### 新規作成したhubotの自動起動化
+
+新しいhubotの名前をmyhubot、ディレクトリを /home/hubot/myhubot とした場合、
+
+```
+ln -s hubot /etc/init.d/myhubot
+cp /etc/conf.d/hubot /etc/conf.d/myhubot
+rc-update add myhubot
+```
+
+/etc/conf.d/myhubot に必要な変数を挿入し HUBOT_DIRと HUBOT_OPTSを書き換える(例えば -a irc を -a slackに)
+
+として myhubotをシステムサービス化する。
