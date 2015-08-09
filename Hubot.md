@@ -100,7 +100,7 @@ rc-update add myhubot
 として myhubotを自動起動サービス化する。また、
 
 ```
-cp /etc/conf.d/hubot /etc/conf.d/myhubot
+cp -a /etc/conf.d/hubot /etc/conf.d/myhubot
 ```
 
 としてサービスの起動設定ファイルを複製し、
