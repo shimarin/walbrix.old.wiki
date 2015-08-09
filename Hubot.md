@@ -89,6 +89,8 @@ slackのチャンネルにhubotを引っ張りこみ、myhubot ping と話しか
 
 ### 新規作成したhubotの自動起動化
 
+rootで作業を行う。
+
 新しいhubotの名前をmyhubot、ディレクトリを /home/hubot/myhubot とした場合、
 
 ```
