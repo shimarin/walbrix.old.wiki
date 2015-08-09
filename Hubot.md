@@ -93,7 +93,7 @@ slackのチャンネルにhubotを引っ張りこみ、myhubot ping と話しか
 ln -s hubot /etc/init.d/myhubot
 rc-update add myhubot
 ```
-として myhubotをシステムサービス化する。また、
+として myhubotを自動起動サービス化する。また、
 
 ```
 cp /etc/conf.d/hubot /etc/conf.d/myhubot
@@ -106,3 +106,5 @@ cp /etc/conf.d/hubot /etc/conf.d/myhubot
 - HUBOT_OPTSの書き換え (例:"-a irc" → "-a slack")
 
 を行う。
+
+自動起動設定を行っただけではサービスは起動されないので、service myhubot startとして手動で起動するか、システム自体を再起動すること。
