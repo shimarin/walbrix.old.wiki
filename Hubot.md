@@ -91,10 +91,18 @@ slackのチャンネルにhubotを引っ張りこみ、myhubot ping と話しか
 
 ```
 ln -s hubot /etc/init.d/myhubot
-cp /etc/conf.d/hubot /etc/conf.d/myhubot
 rc-update add myhubot
 ```
+として myhubotをシステムサービス化する。また、
 
-/etc/conf.d/myhubot に必要な変数を挿入し HUBOT_DIRと HUBOT_OPTSを書き換える(例えば -a irc を -a slackに)
+```
+cp /etc/conf.d/hubot /etc/conf.d/myhubot
+```
 
-として myhubotをシステムサービス化する。
+としてサービスの起動設定ファイルを複製し、
+
+- 必要な変数の挿入(外部サービスのキーなど)
+- HUBOT_DIRの書き換え (例:"/home/hubot/default" → "/home/hubot/myhubot")
+- HUBOT_OPTSの書き換え (例:"-a irc" → "-a slack")
+
+を行う。
