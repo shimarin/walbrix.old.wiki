@@ -13,9 +13,11 @@ hubot translate 翻訳したい文章
 
 ## hubotのカスタマイズ
 
+まずは rootでsshログインし、su - hubot でユーザーをスイッチする。
+
 ### 変数の追加
 
-rootでsshログインし、追加したい機能のために必要な変数を/etc/conf.d/hubot に挿入する。例えば変数 HUBOT_XXXX_YYYY を 0123456789abcdef に設定するのであれば
+追加したい機能のために必要な変数を/etc/conf.d/hubot に挿入する。例えば変数 HUBOT_XXXX_YYYY を 0123456789abcdef に設定するのであれば
 
 ```
 export HUBOT_XXXX_YYYY=0123456789abcdef
@@ -25,11 +27,11 @@ export HUBOT_XXXX_YYYY=0123456789abcdef
 
 ### スクリプトの設置
 
-hubotの実行ユーザーは hubot なので、su - hubot でユーザーをスイッチする。デフォルトの hubot は default サブディレクトリに作成されているので、スクリプトは  default/scripts ディレクトリに設置する。
+デフォルトの hubot は default サブディレクトリに作成されているので、追加のスクリプトは  default/scripts ディレクトリに設置する。
 
 ### hubotの再起動
 
-設定やスクリプトの追加・変更を行ったら、hubotを再起動する。exitで rootユーザーに戻り、
+設定やスクリプトの追加・変更を行ったら、hubotを再起動する。exitで一旦 rootユーザーに戻り、
 
 ```
 service hubot restart
