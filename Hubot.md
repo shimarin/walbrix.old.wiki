@@ -53,7 +53,7 @@ export HUBOT_TRELLO_LIST=cafebabedeadbeefcafebabedeadbeef
 
 ## hubotの新規追加
 
-デフォルトで存在しているhubotの他に、新しく別のhubotを作成することもできる。ここでは、チャットサービスとしてSlackを使用する例を示す。
+デフォルトで存在しているhubotの他に、新しく別のhubotを作成することもできる。ここでは、チャットサービスとしてSlackを使用する新しい hubotを作成する例を示す。
 
 ```
 su - hubot
