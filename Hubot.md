@@ -49,7 +49,7 @@ export HUBOT_TRELLO_KEY=cafebabedeadbeefcafebabedeadbeef
 export HUBOT_TRELLO_LIST=cafebabedeadbeefcafebabedeadbeef
 ```
 
-を挿入したうえで trello.coffee を default/scripts/trello.coffee というファイルとして設置し、service trello restartする。
+を挿入したうえで trello.coffee を default/scripts/ に設置し、service trello restartする。
 
 ## hubotの新規追加
 
