@@ -51,7 +51,7 @@ export HUBOT_TRELLO_KEY=cafebabedeadbeefcafebabedeadbeef
 export HUBOT_TRELLO_LIST=cafebabedeadbeefcafebabedeadbeef
 ```
 
-を挿入したうえで trello.coffee を default/scripts/ に設置し、service trello restartする。
+を挿入したうえで trello.coffee を default/scripts/ に設置し、service trello restartする。なお node-trelloモジュールはシステムに既にインストール済みのため、改めてnpm installする必要はない
 
 ## hubotの新規追加
 
