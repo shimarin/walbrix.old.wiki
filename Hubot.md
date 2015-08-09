@@ -37,7 +37,7 @@ service hubot restart
 
 で hubotを再起動する。再起動に成功すれば、チャットサービス上でhubotが一度切断され再度接続される様子が確認できる。
 
-### Trello連携
+### カスタマイズ例: Trello連携
 
 http://qiita.com/musclemikiya/items/38586a08df799f6069bf
 
