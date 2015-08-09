@@ -13,7 +13,47 @@ hubot translate 翻訳したい文章
 
 ## hubotのカスタマイズ
 
-rootでsshログインし、hubotユーザーにsu -し、適当なbotのディレクトリを作成しそこに移動
+### 変数の追加
+
+rootでsshログインし、追加したい機能のために必要な変数を/etc/conf.d/hubot に挿入する。例えば変数 HUBOT_XXXX_YYYY を 0123456789abcdef に設定するのであれば
+
+```
+export HUBOT_XXXX_YYYY=0123456789abcdef
+```
+
+のような行を /etc/conf.d/hubot に挿入する。
+
+### スクリプトの設置
+
+hubotの実行ユーザーは hubot なので、su - hubot でユーザーをスイッチする。デフォルトの hubot は default サブディレクトリに作成されているので、スクリプトは  default/scripts ディレクトリに設置する。
+
+### hubotの再起動
+
+設定やスクリプトの追加・変更を行ったら、hubotを再起動する。exitで rootユーザーに戻り、
+
+```
+service hubot restart
+```
+
+で hubotを再起動する。再起動に成功すれば、チャットサービス上でhubotが一度切断され再度接続される様子が確認できる。
+
+### Trello連携
+
+http://qiita.com/musclemikiya/items/38586a08df799f6069bf
+
+のようにして Trelloと連携するには、/etc/conf.d/hubot に
+
+```
+export HUBOT_TRELLO_TOKEN=cafebabedeadbeefcafebabedeadbeefcafebabedeadbeef
+export HUBOT_TRELLO_KEY=cafebabedeadbeefcafebabedeadbeef
+export HUBOT_TRELLO_LIST=cafebabedeadbeefcafebabedeadbeef
+```
+
+を挿入したうえで trello.coffee を default/scripts/trello.coffee というファイルとして設置し、service trello restartする。
+
+## hubotの新規追加
+
+デフォルトで存在しているhubotの他に、新しく別のhubotを作成することもできる。ここでは、チャットサービスとしてSlackを使用する例を示す。
 
 ```
 su - hubot
@@ -21,7 +61,7 @@ mkdir myhubot
 cd myhubot
 ```
 
-yo hubot コマンドで hubotを生成、そのさい Bot Adapter: の質問には slack と答える（他は適当で良い）
+yo hubot コマンドで hubotを生成する。そのさい Bot Adapter: の質問には slack と答える（他は適当で良い）
 
 ```
 yo hubot
@@ -44,7 +84,3 @@ slackのチャンネルにhubotを引っ張りこみ、myhubot ping と話しか
 ### Slack側でhubot連携を有効にしてキーを生成する方法
 
 チャンネルの + Add a service integration をクリックして、たくさんある連携可能サービスの中から hubotを選択して有効にする。するとhubot用のキー(API Token)が発行される。
-
-### trello
-
-node-trello を npm install済みなので多分 Trello = require("node-trello") して使えるのではないかと（未テスト）
