@@ -1,5 +1,18 @@
 ダウンロード用コード: MSRJ2F
 
+Webブラウザでアクセスすると、デフォルトの hubotが接続されたチャットサービスに参加できる。
+接続に使用する nickname と channel はデフォルトのままで良い。
+
+```
+hubot ping
+hubot time
+hubot translate 翻訳したい文章
+```
+
+などとして話しかけることで反応を確認することができる。
+
+## hubotのカスタマイズ
+
 rootでsshログインし、hubotユーザーにsu -し、適当なbotのディレクトリを作成しそこに移動
 
 ```
