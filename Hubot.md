@@ -40,7 +40,7 @@ export HUBOT_XXXX_YYYY=0123456789abcdef
 service hubot restart
 ```
 
-で hubotを再起動する。再起動に成功すれば、チャットサービス上でhubotが一度切断され再度接続される様子が確認できる。
+で hubotを再起動する。再起動に成功すれば、チャットサービス上でhubotが一度切断され再度接続される様子が確認できる。問題がある場合はログファイル /var/log/hubot/hubot.log を確認する。
 
 ### カスタマイズ例: Trello連携
 
