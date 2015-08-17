@@ -51,7 +51,7 @@ http://qiita.com/musclemikiya/items/38586a08df799f6069bf
 ```
 export HUBOT_TRELLO_TOKEN=cafebabedeadbeefcafebabedeadbeefcafebabedeadbeef
 export HUBOT_TRELLO_KEY=cafebabedeadbeefcafebabedeadbeef
-export HUBOT_TRELLO_LIST=cafebabedeadbeefcafebabedeadbeef
+export HUBOT_TRELLO_TODO=cafebabedeadbeefcafebabedeadbeef
 ```
 
 を挿入したうえで trello.coffee を default/scripts/ に設置し、service trello restartする。なお node-trelloモジュールはシステムに既にインストール済みのため、改めてnpm installする必要はない
