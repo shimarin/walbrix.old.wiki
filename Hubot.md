@@ -115,3 +115,7 @@ cp -a /etc/conf.d/hubot /etc/conf.d/myhubot
 を行う。
 
 自動起動設定を行っただけではサービスは起動されないので、すぐに起動するには service myhubot startとして手動で起動するか、システム自体を再起動すること。
+
+## うまくいかない場合
+
+/var/log/hubot 以下にエラーログが出ている可能性がある
