@@ -5,7 +5,7 @@
 
 古いバージョンの tt-rss仮想アプライアンスから新しいバージョンの tt-rss仮想アプライアンスへデータを移行する方法
 
-移行元で
+移行元仮想マシンで
 
 ```
 mysqldump tt-rss > tt-rss.sql
@@ -13,7 +13,7 @@ mysqldump tt-rss > tt-rss.sql
 
 を実行してデータベースをダンプし、ダンプしたファイルを新しい仮想マシンに何とかしてコピーする。
 
-移行先で
+移行先仮想マシで
 
 ```
 mysql -u tt-rss tt-rss < tt-rss.sql
