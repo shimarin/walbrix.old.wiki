@@ -31,3 +31,30 @@ discourse.confを更新したら
 ```
 
 としてサービスを再起動するか、仮想マシンをまるごと再起動する。
+
+## 旧バージョンからのデータ移行
+
+旧バージョンの仮想マシンにて (/home/discourse/default は /var/www/localhost/htdocsの場合もあり)
+```
+pg_dump -U discourse discourse > discourse.sql
+cd /home/discourse/default
+tar zcf ~/discourse.tar.gz public/uploads config/discourse.conf
+```
+
+discourse.sql と discourse.tar.gz を新バージョンの仮想マシンにコピー
+
+新バージョンの仮想マシンにて
+```
+service discourse stop
+dropdb discourse
+createdb createdb discourse -E utf-8 -T template0 -O discourse -U postgres
+psql -U discourse discourse -f discourse.sql
+
+su - discourse
+cd /home/discourse/default
+tar zxf ~/discourse.tar.gz
+bundle exec rake db:migrate RAILS_ENV=production
+exit
+
+service discourse start
+```
