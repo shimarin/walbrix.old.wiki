@@ -41,18 +41,18 @@ cd /home/discourse/default
 tar zcf ~/discourse.tar.gz public/uploads config/discourse.conf
 ```
 
-discourse.sql と discourse.tar.gz を新バージョンの仮想マシンにコピー
+discourse.sql と discourse.tar.gz を新バージョンの仮想マシンの /tmp にコピー
 
 新バージョンの仮想マシンにて
 ```
 service discourse stop
 dropdb discourse
 createdb createdb discourse -E utf-8 -T template0 -O discourse -U postgres
-psql -U discourse discourse -f discourse.sql
+psql -U discourse discourse -f /tmp/discourse.sql
 
 su - discourse
 cd /home/discourse/default
-tar zxf ~/discourse.tar.gz
+tar zxf /tmp/discourse.tar.gz
 bundle exec rake db:migrate RAILS_ENV=production
 exit
 
