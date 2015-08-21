@@ -22,6 +22,8 @@ smtp_user_name = **有効なgmailアドレス**
 smtp_password = **gmailのパスワード**
 ```
 
+Discourseはメール経由でユーザー登録を受け付けるため、この設定は必須である。
+
 ### 設定の反映
 
 discourse.confを更新したら
