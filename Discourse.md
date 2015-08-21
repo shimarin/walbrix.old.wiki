@@ -1,0 +1,31 @@
+- ダウンロード用コード: fjMDCa
+- デフォルトの管理者ID/Password: system/admin
+
+## 設定ファイルについて
+
+Walbrix版 discourseの設定ファイルは /home/discourse/default/config/discourse.conf となっている。
+
+hostname= 行にはこのフォーラムを公開するホスト名をセットする。メールに記載されるURLなどに使用されるため正しいホスト名をセットする必要がある。
+
+developer_emails= 行には、問答無用で管理者扱いにしたいメールアドレスをカンマ区切りで記入する。Walbrix版 discourseでは systemアカウントでログインが出来るようになっているが、実運用では systemアカウントでのログインは禁止して管理者のメールアドレスをここに書く方が好ましい。
+
+### メール送信に関する設定
+
+Walbrix版discourseはローカルのpostfixを使ってメールを外に出すように設定されているが、OP25Bの制約を受けている環境ではこのままだとメールがインターネット側へ飛んでいかない。代わりに gmailの SMTPサーバを使うには下記のように設定する。
+
+```
+smtp_address = smtp.gmail.com
+smtp_port = 587
+smtp_user_name = **有効なgmailアドレス**
+smtp_password = **gmailのパスワード**
+```
+
+### 設定の反映
+
+discourse.confを更新したら
+
+```
+/etc/init.d/discourse restart
+```
+
+としてサービスを再起動するか、仮想マシンをまるごと再起動する。
