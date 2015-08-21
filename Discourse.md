@@ -1,6 +1,8 @@
 - ダウンロード用コード: fjMDCa
 - デフォルトの管理者ID/Password: system/admin
 
+参考記事: [モバイル対応が特徴のモダンなフォーラムプラットフォーム「Discourse 1.0」が登場 | OSDN Magazine](http://osdn.jp/magazine/14/09/03/062600)
+
 ## 設定ファイルについて
 
 Walbrix版 discourseの設定ファイルは /home/discourse/default/config/discourse.conf となっている。
