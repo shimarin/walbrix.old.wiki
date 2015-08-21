@@ -34,6 +34,10 @@ discourse.confを更新したら
 
 ## 旧バージョンからのデータ移行
 
+古いDiscourse仮想マシンから新しい Discourse仮想マシンへデータを移行するには、データベース(PostgreSQL,データベース名 discourse)と public/uploads ディレクトリをコピーしてDBのバージョンアップコマンド(bundle rake db:migrate RAILS_ENV=production)を実行する。
+
+### 作業例
+
 旧バージョンの仮想マシンにて (/home/discourse/default は /var/www/localhost/htdocsの場合もあり)
 ```
 pg_dump -U discourse discourse > discourse.sql
