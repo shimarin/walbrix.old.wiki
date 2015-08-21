@@ -51,7 +51,7 @@ createdb createdb discourse -E utf-8 -T template0 -O discourse -U postgres
 psql -U discourse discourse -f /tmp/discourse.sql
 
 su - discourse
-cd /home/discourse/default
+cd ~/default
 tar zxf /tmp/discourse.tar.gz
 bundle exec rake db:migrate RAILS_ENV=production
 exit
