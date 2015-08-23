@@ -11,7 +11,7 @@ useradd -m myuser
 passwd myuser
 ```
 
-でユーザー名とパスワードをシステムセットし、/etc/gateone/conf.d/20authentication.conf 内の "auth" プロパティを "pam" に書き換え、 service gateone restartで GateOneを再起動する。
+でシステムユーザーの作成とパスワードのセットを行い、/etc/gateone/conf.d/20authentication.conf 内の "auth" プロパティを "pam" に書き換え、 service gateone restartで GateOneを再起動する。
 
 ### Google認証
 
