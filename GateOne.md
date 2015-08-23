@@ -21,7 +21,7 @@ passwd myuser
 "google_oauth": {"key": "クライアントID", "secret": "クライアントシークレット"}
 ```
 
-上記までで Google認証による GateOneへのアクセス制限を行うことができるが、このままではGoogleのIDを持っている者全てのアクセスを許してしまうため /etc/gateone/conf.d/50terminal.conf に変更を行う。
+上記までで Google認証による GateOneへのアクセス制限を行うことができるが、このままではGoogleのIDを持っている者全てのアクセスを許してしまうため /etc/gateone/conf.d/50terminal.conf にも変更を行う。
 
 ```
 "*":{
