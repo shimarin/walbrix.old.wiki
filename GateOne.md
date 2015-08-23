@@ -28,7 +28,7 @@ passwd myuser
     ...
     "allow": false
 },
-"user.upn=(shimarin@gmail.com)": {"terminal": { "commands":{}, "allow": true } }
+"user.upn=(test@gmail.com|example@gmail.com)": {"terminal": { "commands":{}, "allow": true } }
 ```
 
 必要な設定ファイルの書き換えを行ったら service gateone restart で反映させる。jsonファイルにエラーがあると gateoneは起動しないので、そのような疑いのある場合はコマンドラインから直接 gateone を起動してみるとエラーが表示される。
