@@ -15,10 +15,9 @@ passwd myuser
 
 アプリの承認済みの JavaScript 生成元として GateOneのURLを、承認済みのリダイレクトURIとして GateOneのURLに /auth を追加したものを登録する。
 
-/etc/gateone/conf.d/20authentication.conf の "gateone" オブジェクトに下記プロパティを追加
+/etc/gateone/conf.d/20authentication.conf の "gateone" オブジェクトにて "auth" プロパティを "google" にセットしたうえで、下記のように "google_oauth" プロパティを追加
 
 ```
-"auth": "google",
 "google_oauth": {"key": "クライアントID", "secret": "クライアントシークレット"}
 ```
 
