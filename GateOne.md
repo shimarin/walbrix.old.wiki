@@ -10,3 +10,15 @@ passwd myuser
 でユーザー名とパスワードをシステムセットし、/etc/gateone/conf.d/20authentication.conf で "auth" を "pam" に書き換え、 service gateone restartで GateOneを再起動する。
 
 ### Google認証
+
+[Googleデベロッパーコンソール](https://console.developers.google.com) でアプリ登録(Web Application) を行い、クライアントID と クライアントシークレットを取得する。
+
+アプリの承認済みの JavaScript 生成元として GateOneのURLを、承認済みのリダイレクトURIとして GateOneのURLに /auth を追加したものを登録する。
+
+/etc/gateone/conf.d/20authentication.conf の "gateone" オブジェクトに下記プロパティを追加
+
+```
+"google_oauth": {"key": "クライアントID", "secret": "クライアントシークレット"}
+```
+
+上記までで Google認証による GateOneへのアクセス制限を行うことができるが、このままではGoogleのIDを持っている者全てのアクセスを許してしまうため /etc/gateone/conf.d/50terminal.conf に変更を行う。
