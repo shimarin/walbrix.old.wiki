@@ -18,6 +18,7 @@ passwd myuser
 /etc/gateone/conf.d/20authentication.conf の "gateone" オブジェクトに下記プロパティを追加
 
 ```
+"auth": "google",
 "google_oauth": {"key": "クライアントID", "secret": "クライアントシークレット"}
 ```
 
