@@ -31,4 +31,6 @@ passwd myuser
 "user.upn=(test@gmail.com|example@gmail.com)": {"terminal": { "commands":{}, "allow": true } }
 ```
 
+この設定を行うと、user.upn=で指定されたGoogleアカウント以外のアクセスに対して一切のアプリケーションが表示されなくなる。
+
 必要な設定ファイルの書き換えを行ったら service gateone restart で反映させる。jsonファイルにエラーがあると gateoneは起動しないので、そのような疑いのある場合はコマンドラインから直接 gateone を起動してみるとエラーが表示される。
