@@ -22,3 +22,13 @@ passwd myuser
 ```
 
 上記までで Google認証による GateOneへのアクセス制限を行うことができるが、このままではGoogleのIDを持っている者全てのアクセスを許してしまうため /etc/gateone/conf.d/50terminal.conf に変更を行う。
+
+```
+"*":{
+    ...
+    "allow": false
+},
+"user.upn=(shimarin@gmail.com)": {"terminal": { "commands":{}, "allow": true } }
+```
+
+必要な設定ファイルの書き換えを行ったら service gateone restart で反映させる。
