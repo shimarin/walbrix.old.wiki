@@ -39,4 +39,4 @@ mount -o remount,ro /.overlay/boot
 
 ### 注意事項
 
-/.overlay/boot/boot/grub/walbrix.cfg の内容は EFI版 Xenを起動するときには効きません。EFI版 Xenの起動パラメータを grubから与えることは出来ないためです。EFI版 Xenで起動する時の各種パラメータを調整したい場合は /.overlay/boot/EFI/Walbrix/xen.cfg を変更してください。
+/.overlay/boot/boot/grub/walbrix.cfg の内容は EFI版 Xenを起動するときには効きません。WALBRIX_GRUB_DEFAULTで EFI版のXenをデフォルトにすることだけは出来ますが、その後の動作に関わる変数（例えばWALBRIX_DOM0_MEM）は無視されます。これは、EFI版 Xenの起動パラメータを grubから与えることは出来ないためです。EFI版 Xenで起動する時の各種パラメータを調整したい場合は /.overlay/boot/EFI/Walbrix/xen.cfg を変更してください。
