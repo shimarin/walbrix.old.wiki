@@ -24,3 +24,5 @@ Rows matched: 2  Changed: 2  Warnings: 0
 ```
 exit
 ```
+
+上記が完了したら、ブラウザでアクセスして表示を確認してください。
