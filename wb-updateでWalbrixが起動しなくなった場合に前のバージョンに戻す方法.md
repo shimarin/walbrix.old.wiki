@@ -18,7 +18,7 @@ mv walbrix.old walbrix
 
 起動パーティションを書き込み不可に戻す
 ```
-mount -o remount,rw /.overlay/boot
+mount -o remount,ro /.overlay/boot
 ```
 
 再起動
