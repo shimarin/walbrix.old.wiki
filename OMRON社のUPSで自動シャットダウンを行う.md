@@ -12,6 +12,10 @@ zipファイルを unzipし、
 
  する。
 
+```/usr/lib/ssd/master/config.sh```
+
+にて初期設定をし、
+
 ```service SimpleShutdown start```
 
 でUPS監視サービス起動。
