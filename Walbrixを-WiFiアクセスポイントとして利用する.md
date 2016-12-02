@@ -2,6 +2,8 @@
 
 2万円くらいで売っている超小型ベアボーンPCを「仮想サーバの動く WiFiアクセスポイント」にできる。
 
+![こういうの](http://static.walbrix.net/img/ecs-livestation.jpg)
+
 ## 前提条件
 
 - Walbrix 4.8.11以降
