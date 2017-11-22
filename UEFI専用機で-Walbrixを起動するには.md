@@ -12,3 +12,7 @@ Walbrix X.Y.Z(EFI Xen)
 この問題の原因は、ノーマルのXenが BIOS版のgrubから起動されること以外想定して作られていないためです。Xen 4.6で multiboot2プロトコルに対応することで解決するのかもしれませんが、どうなるかはわかりません。
 
 http://wiki.xenproject.org/wiki/Xen_EFI
+
+### 2017-11-22 追記
+
+Xen 4.9で multiboot2プロトコルに対応されたことにより、BIOSかUEFIかを気にすることなく Walbrixを起動できるようになりました。（Walbrix 4.14.1 から有効）
